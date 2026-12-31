@@ -3,6 +3,7 @@ services:
   - type: web
     name: marketplace
     runtime: node
+    rootDir: marketplace
     plan: free
     region: frankfurt
     buildCommand: npm ci --include=dev && npm run build
